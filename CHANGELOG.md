@@ -10,6 +10,13 @@ Only the most recent releases are listed below. Every release, including those
 no longer shown here, is published with its full notes at
 [github.com/caura-ai/caura/releases](https://github.com/caura-ai/caura/releases).
 
+## [3.56.11](https://github.com/caura-ai/caura/compare/backend-v3.56.10...backend-v3.56.11) (2026-12-06)
+
+
+### Bug Fixes
+
+* **background:** remember a full tenant budget instead of asking the writer each attempt ([#2549](https://github.com/caura-ai/caura/issues/2549)) ([e366a41](https://github.com/caura-ai/caura/commit/e366a4182e492e63451d50eefbd8640d83b7d820))
+
 ## [3.56.10](https://github.com/caura-ai/caura/compare/backend-v3.56.9...backend-v3.56.10) (2026-12-02)
 
 
